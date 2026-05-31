@@ -11,6 +11,8 @@ import sys
 import unittest
 
 
+import utils.transport
+import utils.session
 def main(argv=None):
     argv = argv if argv is not None else sys.argv[1:]
     verbosity = 2 if ('-v' in argv or '--verbose' in argv) else 1
